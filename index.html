@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Muhammad Fathur Rahman - Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-logo">
+        <span class="loading-logo-text">Loading</span>
+      </div>
+      <div class="loading-bar">
+        <div class="loading-bar-progress"></div>
+      </div>
+      <p class="loading-text">Please Wait...</p>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar__logo">
+      <span class="logo-text">Fathur</span>
+    </div>
+
+    <ul class="navbar__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <label class="theme-toggle">
+        <input type="checkbox" id="theme-toggle">
+        <span class="toggle-slider">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </span>
+      </label>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <span class="hero__badge">Available for Work</span>
+      <h1 class="hero__title">
+        Hi, saya <span class="highlight">Muhammad Fathur Rahman.</span><br>
+        Mahasiswa Sistem Informasi UMSU.
+      </h1>
+      <p class="hero__desc">
+        Saya membangun website yang cepat, modern, dan responsif.
+        Fokus pada clean design, performa tinggi, dan pengalaman pengguna terbaik.
+      </p>
+      <div class="hero__actions">
+        <a href="#about" class="btn-primary">Lihat Keahlian</a>
+        <a href="#contact" class="btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Keahlian Saya</h2>
+        <p class="section-subtitle">Teknologi yang saya kuasai untuk membuat website modern</p>
+      </div>
+
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <i class="devicon-html5-plain colored"></i>
+          </div>
+          <h3>HTML5</h3>
+          <p>Struktur website yang semantic, rapi, dan SEO friendly.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <i class="devicon-css3-plain colored"></i>
+          </div>
+          <h3>CSS3</h3>
+          <p>Responsive design, Flexbox, Grid, dan animasi modern.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <i class="devicon-javascript-plain colored"></i>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Interaktivitas website dengan DOM dan API modern.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <i class="devicon-python-plain colored"></i>
+          </div>
+          <h3>Python</h3>
+          <p>Programming language untuk automation, web scraping, dan data processing.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <i class="devicon-git-plain colored"></i>
+          </div>
+          <h3>Git & GitHub</h3>
+          <p>Version control dan kolaborasi tim profesional.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-subtitle">Beberapa project yang telah saya buat dengan teknologi modern</p>
+      </div>
+
+      <div class="projects__grid">
+        
+        <div class="project-card">
+          <div class="project-card__header">
+            <div class="project-icon">
+              <img src="project-1.png">
+            </div>
+
+          </div>
+          <h3>Program Check Khodam</h3>
+          <p>Aplikasi Python untuk mengecek khodam dengan sistem random generation yang fun dan interaktif.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Random</span>
+            <span class="tech-tag">Tkinter</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Hubungi Saya</h2>
+      <p class="section-subtitle">Silakan hubungi saya melalui kontak di bawah ini.</p>
+    </div>
+    
+    <div class="contact-modern">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-card-modern">
+        <h3>Direct Contact</h3>
+        <p class="contact-desc">
+          Tertarik bekerja sama atau diskusi project? Hubungi saya melalui kontak berikut.
+        </p>
+
+        <!-- Email -->
+        <div class="contact-row">
+          <div class="contact-icon-modern">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div>
+            <span>Email</span>
+            <a href="mailto:mhdfathur336@gmail.com">
+              mhdfathur336@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="contact-row">
+          <div class="contact-icon-modern">
+            <i class="fas fa-phone"></i>
+          </div>
+          <div>
+            <span>Phone</span>
+            <a href="tel:+6281262698635">
+              +62 812-6269-8635
+            </a>
+          </div>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="contact-row">
+          <div class="contact-icon-modern">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <div>
+            <span>WhatsApp</span>
+            <a href="https://wa.me/6281262698635" target="_blank">
+              Chat via WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SOCIAL MEDIA -->
+      <div class="contact-card-modern">
+        <h3>Social Media</h3>
+        <p class="contact-desc">
+          Ikuti perjalanan saya di dunia web development.
+        </p>
+
+        <!-- Instagram -->
+        <div class="contact-row">
+          <div class="contact-icon-modern">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <div>
+            <span>Instagram</span>
+            <a href="https://instagram.com/mhdfthur.xyz" target="_blank">
+              @mhdfthur.xyz
+            </a>
+          </div>
+        </div>
+
+        <!-- GitHub -->
+        <div class="contact-row">
+          <div class="contact-icon-modern">
+            <i class="fab fa-github"></i>
+          </div>
+          <div>
+            <span>GitHub</span>
+            <a href="https://github.com/Fathur336" target="_blank">
+              github.com/Fathur336
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="footer-content">
+      <p>&copy; 2026 Muhammad Fathur Rahman. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
